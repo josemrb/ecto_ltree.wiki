@@ -1,5 +1,3 @@
-# Past Releases
-
 ### If you are using Elixir >= v1.7 and Ecto ~> 3.2
 
 ```ex
